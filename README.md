@@ -10,12 +10,9 @@ This project predicts whether a customer will leave (churn) or not.
 ## Model:
 - Decision Tree Classifier
 
-## Accuracy:
-(Add your result here)
-
 ## Files:
 - Dataset
 - Jupyter Notebook
 
 ## Author:
-(Your Name)
+(Abhishek Gond)
